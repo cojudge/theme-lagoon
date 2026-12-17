@@ -2,11 +2,10 @@
 
 Sandy light background with deep teal accents, plus a matching code-editor theme.
 
-This repo is **private**, so installing it needs GitHub access:
+Install it from the Plugins page in Cojudge (Explore → Lagoon), or:
 
 ```bash
-gh auth login              # or set GH_TOKEN
-cojudge plugin install cojudge/theme-lagoon
+cojudge plugin install theme-lagoon
 ```
 
 Then choose **Lagoon** in the Theme menu.
