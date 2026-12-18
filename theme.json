@@ -80,6 +80,15 @@
       "editorWidget.border": "#e6dac4",
       "editorSuggestWidget.background": "#fbf6ec",
       "editorSuggestWidget.selectedBackground": "#2dd4bf33",
+      "editorSuggestWidget.border": "#e6dac4",
+      "editorSuggestWidget.foreground": "#17302e",
+      "editorSuggestWidget.selectedForeground": "#17302e",
+      "editorSuggestWidget.highlightForeground": "#0f766e",
+      "editorSuggestWidget.focusHighlightForeground": "#0f766e",
+      "editorSuggestWidget.selectedIconForeground": "#17302e",
+      "list.activeSelectionForeground": "#17302e",
+      "list.focusHighlightForeground": "#0f766e",
+      "list.highlightForeground": "#0f766e",
       "editorHoverWidget.background": "#fbf6ec",
       "editorHoverWidget.border": "#e6dac4"
     }
